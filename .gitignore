@@ -1,0 +1,8 @@
+target/
+verify-cookie.txt
+.env
+*.log
+.idea/
+.DS_Store
+frontend/node_modules/
+frontend/dist/
