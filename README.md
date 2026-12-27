@@ -2,7 +2,7 @@
 
 [![Java 17](https://img.shields.io/badge/Java-17-blue?logo=openjdk)](https://openjdk.org/) [![React](https://img.shields.io/badge/React-19-149eca?logo=react)](https://react.dev/) [![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.4.1-6db33f?logo=springboot)](https://spring.io/projects/spring-boot)
 
-Velvet Screen is a premium React cinema app backed by a Spring Boot REST API. The Now Showing dashboard highlights six current titles; the paginated Movie Collection shows four larger cards per page with uncropped posters. Use the member sidebar to navigate to showtimes, choose seats, and revisit confirmed tickets.
+Velvet Screen is a premium React cinema app backed by a Spring Boot REST API. The Now Showing dashboard highlights six current titles; the paginated Movie Collection shows four larger cards per page with uncropped posters. Use  the member sidebar to navigate to showtimes, choose seats, and revisit confirmed tickets.
 
 - **Live application:** [Open Velvet Screen](https://velvet-screen.onrender.com)
 - **Demo account:** `demo@grandlumiere.com` / `movie123`
