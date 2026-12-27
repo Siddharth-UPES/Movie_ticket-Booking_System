@@ -13,6 +13,8 @@ Velvet Screen is a premium React cinema app backed by a Spring Boot REST API. Th
 
 ## Public deployment on Render
 
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/Siddharth-UPES/Movie_ticket-Booking_System)
+
 The root `render.yaml` configures a public Render web service that builds the app with the included Dockerfile and serves the React frontend and Spring Boot API together.
 
 1. Push this project to a GitHub repository.
